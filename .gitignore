@@ -1,0 +1,6 @@
+# Your personal study data — private, and the program recreates it on first run
+sessions.json
+
+# Python's auto-generated cache files (not source code)
+__pycache__/
+*.pyc
